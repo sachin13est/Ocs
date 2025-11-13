@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        td>img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+        }
+    </style>
+    <title>Title</title>
+</head>
+
+<body>
+
+    <h1 class="display-5 my-5 text-center">Comparison_Tool</h1>
+    <div class="container">
+        <div class="col-md-9 mx-auto">
+            <table class="table">
+                <tr class="bg-light">
+                    <th>Select Product</th>
+                    <th width="300px">
+                        <select class="form-control" id="select1" onchange="item1(this.value)">
+                            <option value="0">-- Select Anyone --</option>
+                        </select>
+                    </th>
+                    <th width="300px">
+                        <select class="form-control" id="select2" onchange="item2(this.value)">
+                            <option value="0">-- Select Anyone --</option>
+                        </select>
+                    </th>
+                </tr>
+                <tr>
+                    <th>Image</th>
+                    <td>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/1665px-No-Image-Placeholder.svg.png"
+                            id="img1" alt=" ">
+                    </td>
+                    <td>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/1665px-No-Image-Placeholder.svg.png"
+                            id="img2" alt=" ">
+                    </td>
+                </tr>
+                <tr>
+                    <th>Brand</th>
+                    <td id="brand1">N/A</td>
+                    <td id="brand2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Price</th>
+                    <td id="price1">N/A</td>
+                    <td id="price2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Description</th>
+                    <td id="desc1">N/A</td>
+                    <td id="desc2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Display</th>
+                    <td id="display1">N/A</td>
+                    <td id="display2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Processor</th>
+                    <td id="pre1">N/A</td>
+                    <td id="pre2">N/A</td>
+                </tr>
+                <tr>
+                    <th>RAM</th>
+                    <td id="ram1">N/A</td>
+                    <td id="ram2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Storage</th>
+                    <td id="st1">N/A</td>
+                    <td id="st2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Rear Camera</th>
+                    <td id="rc1">N/A</td>
+                    <td id="rc2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Front Camera</th>
+                    <td id="fc1">N/A</td>
+                    <td id="fc2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Battery</th>
+                    <td id="battery1">N/A</td>
+                    <td id="battery2">N/A</td>
+                </tr>
+                <tr>
+                    <th>OS</th>
+                    <td id="os1">N/A</td>
+                    <td id="os2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Weight</th>
+                    <td id="wt1">N/A</td>
+                    <td id="wt2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Connectivity</th>
+                    <td id="cn1">N/A</td>
+                    <td id="cn2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Additional Features</th>
+                    <td id="af1">N/A</td>
+                    <td id="af2">N/A</td>
+                </tr>
+            </table>
+
+        </div>
+    </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js "></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js "></script>
+</body>
+
+</html>
+
+<script src="src1/data1.js"></script>
+<script src="main.js"></script>
